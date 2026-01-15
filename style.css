@@ -1,0 +1,19 @@
+body {
+  background-color: dimgrey;
+}
+
+h3 {
+  background-color: white;
+  text-align: center;
+  padding: 2%;
+  font-size: x-large;
+}
+
+img {
+  height: 250px;
+  padding-left: 2%;
+}
+p {
+  float: right;
+  padding-right: 50%;
+}
